@@ -35,19 +35,19 @@ With the power of the latest artificial intelligence research, people analyze & 
 
 ## Agents
 
-* [TradingAgents](https://github.com/TauricResearch/TradingAgents) ⭐ 124,062 | 🐛 168 | 🌐 TypeScript | 📅 2026-11-25 - Multi-Agents LLM Financial Trading Framework.
+* [TradingAgents](https://github.com/TauricResearch/TradingAgents) ⭐ 124,145 | 🐛 169 | 🌐 TypeScript | 📅 2026-11-25 - Multi-Agents LLM Financial Trading Framework.
 
-* [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ⭐ 39,216 | 🐛 41 | 🌐 Python | 📅 2026-11-28 - Multi-agent finance research workspace for strategy generation, backtests, portfolio analysis, and research insights.
+* [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ⭐ 39,326 | 🐛 59 | 🌐 Python | 📅 2026-11-29 - Multi-agent finance research workspace for strategy generation, backtests, portfolio analysis, and research insights.
 
-* 🌟🌟 [nofx](https://github.com/NoFxAiOS/nofx) ⭐ 13,360 | 🐛 522 | 🌐 Go | 📅 2026-11-04 - A multi-exchange Al trading platform with multi-Ai competition self-evolution, and real-time dashboard.
+* 🌟🌟 [nofx](https://github.com/NoFxAiOS/nofx) ⭐ 13,362 | 🐛 522 | 🌐 Go | 📅 2026-11-04 - A multi-exchange Al trading platform with multi-Ai competition self-evolution, and real-time dashboard.
 
-* 🌟 [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) ⭐ 8,493 | 🐛 84 | 🌐 Python | 📅 2026-10-24 - An Open-Source AI Agent Platform for Financial Analysis using LLMs.
+* 🌟 [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) ⭐ 8,494 | 🐛 84 | 🌐 Python | 📅 2026-10-24 - An Open-Source AI Agent Platform for Financial Analysis using LLMs.
 
-* 🌟 [ATLAS](https://github.com/chrisworsey55/atlas-gic) ⭐ 2,466 | 🐛 3 | 🌐 Python | 📅 2026-09-22 - Self-improving AI trading system with 25 agents, Karpathy-style autoresearch, Darwinian selection, autonomous agent spawning, and multi-cohort meta-weighting.
+* 🌟 [ATLAS](https://github.com/chrisworsey55/atlas-gic) ⭐ 2,467 | 🐛 3 | 🌐 Python | 📅 2026-09-22 - Self-improving AI trading system with 25 agents, Karpathy-style autoresearch, Darwinian selection, autonomous agent spawning, and multi-cohort meta-weighting.
 
 * [oracle3](https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent) ⭐ 574 | 🐛 10 | 🌐 Python | 📅 2026-11-25 - Prediction-market trading engine and MCP server for Kalshi, Polymarket, and Solana, with fee-aware no-arbitrage checks across related contracts and live or paper execution.
 
-* [FriesTrader](https://github.com/YizhiSong/FriesTrader) ⭐ 322 | 🐛 1 | 🌐 Python | 📅 2026-11-07 - Claude Code template for automated live orders through Robinhood Agentic Trading MCP, with rule-based position sizing and trade limits. Requires an eligible Robinhood Agentic Trading account.
+* [FriesTrader](https://github.com/YizhiSong/FriesTrader) ⭐ 322 | 🐛 0 | 🌐 Python | 📅 2026-11-07 - Claude Code template for automated live orders through Robinhood Agentic Trading MCP, with rule-based position sizing and trade limits. Requires an eligible Robinhood Agentic Trading account.
 
 * [LLM\_trader](https://github.com/qrak/LLM_trader) ⭐ 141 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - An LLM trading agent that reads a chart rendered from every closed candle, retrieves its own closed trades as memory, and publishes every prompt, decision and loss; paper trading with a ledger the repo can reproduce.
 
@@ -85,8 +85,8 @@ With the power of the latest artificial intelligence research, people analyze & 
 
 ## LLMs
 
-* 🌟 [AI Hedge Fund](https://github.com/virattt/ai-hedge-fund) ⭐ 64,895 | 🐛 197 | 🌐 Python | 📅 2026-11-09 - Explore the use of AI to make trading decisions.
-* [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) ⭐ 21,735 | 🐛 48 | 🌐 Jupyter Notebook | 📅 2026-11-18 - Provides a playground for all people interested in LLMs and NLP in Finance.
+* 🌟 [AI Hedge Fund](https://github.com/virattt/ai-hedge-fund) ⭐ 64,907 | 🐛 198 | 🌐 Python | 📅 2026-11-09 - Explore the use of AI to make trading decisions.
+* [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) ⭐ 21,741 | 🐛 48 | 🌐 Jupyter Notebook | 📅 2026-11-18 - Provides a playground for all people interested in LLMs and NLP in Finance.
 * [Hands-on LLMs: Train and Deploy a Real-time Financial Advisor](https://github.com/iusztinpaul/hands-on-llms) ⚠️ Archived - Train and deploy a real-time financial advisor chatbot with Falcon 7B and CometLLM.
 * 🌟🌟 [MarS](https://github.com/microsoft/MarS) ⭐ 1,892 | 🐛 17 | 🌐 Python | 📅 2026-09-28 - A Financial Market Simulation Engine Powered by Generative Foundation Model.
 * [PIXIU](https://github.com/chancefocus/PIXIU) ⭐ 896 | 🐛 13 | 🌐 Jupyter Notebook | 📅 2026-10-08 - An open-source resource providing a financial large language model, a dataset with 136K instruction samples, and a comprehensive evaluation benchmark.
@@ -121,42 +121,42 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 
 ### Market Data
 
-* [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) ⭐ 5,352 | 🐛 9 | 🌐 Python | 📅 2026-11-28 - MCP server with 39 tools for screeners, multi-timeframe technical analysis, walk-forward backtests, news and sentiment across stocks, crypto, forex, and futures.
-* [dgunning/edgartools](https://github.com/dgunning/edgartools) ⭐ 2,890 | 🐛 24 | 🌐 Python | 📅 2026-11-29 - 11 MCP tools for SEC EDGAR — every filing type (10-K, 10-Q, 8-K, S-1), no API key required; 1,800+ Smithery installs.
+* [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) ⭐ 5,356 | 🐛 9 | 🌐 Python | 📅 2026-11-28 - MCP server with 39 tools for screeners, multi-timeframe technical analysis, walk-forward backtests, news and sentiment across stocks, crypto, forex, and futures.
+* [dgunning/edgartools](https://github.com/dgunning/edgartools) ⭐ 2,894 | 🐛 18 | 🌐 Python | 📅 2026-11-30 - 11 MCP tools for SEC EDGAR — every filing type (10-K, 10-Q, 8-K, S-1), no API key required; 1,800+ Smithery installs.
 * [financial-datasets/mcp-server](https://github.com/financial-datasets/mcp-server) ⭐ 2,332 | 🐛 17 | 🌐 Python | 📅 2025-06-05 - Structured access to income statements, balance sheets, cash flows, stock prices, and market news via the Financial Datasets API.
-* [TickDB/tickdb-unified-realtime-marketdata-api](https://github.com/TickDB/tickdb-unified-realtime-marketdata-api) ⭐ 945 | 🐛 2 | 🌐 Python | 📅 2026-11-06 - 13-tool unified real-time and historical market data across Forex, US/HK/CN stocks, and crypto.
+* [TickDB/tickdb-unified-realtime-marketdata-api](https://github.com/TickDB/tickdb-unified-realtime-marketdata-api) ⭐ 948 | 🐛 2 | 🌐 Python | 📅 2026-11-06 - 13-tool unified real-time and historical market data across Forex, US/HK/CN stocks, and crypto.
 * [guangxiangdebizi/FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP) ⭐ 875 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-23 - Integrates Tushare (Chinese A-shares, funds, bonds, macro) and Binance (crypto) for LLM financial data access.
-* [massive-com/mcp\_massive](https://github.com/massive-com/mcp_massive) ⭐ 404 | 🐛 16 | 🌐 Python | 📅 2026-11-20 - Polygon.io professional-grade real-time and historical data for stocks, forex, crypto, and options.
+* [massive-com/mcp\_massive](https://github.com/massive-com/mcp_massive) ⭐ 405 | 🐛 16 | 🌐 Python | 📅 2026-11-20 - Polygon.io professional-grade real-time and historical data for stocks, forex, crypto, and options.
 * [Alex2Yang97/yahoo-finance-mcp](https://github.com/Alex2Yang97/yahoo-finance-mcp) ⭐ 372 | 🐛 12 | 🌐 Python | 📅 2026-09-19 - Yahoo Finance MCP: stock quotes, financials, options chains, and market news.
-* [zwldarren/akshare-one-mcp](https://github.com/zwldarren/akshare-one-mcp) ⭐ 247 | 🐛 7 | 🌐 Python | 📅 2026-11-26 - AKShare API for Chinese stock market: historical prices, real-time quotes, financial reports, and news.
+* [zwldarren/akshare-one-mcp](https://github.com/zwldarren/akshare-one-mcp) ⭐ 248 | 🐛 7 | 🌐 Python | 📅 2026-11-26 - AKShare API for Chinese stock market: historical prices, real-time quotes, financial reports, and news.
 * [alphavantage/alpha\_vantage\_mcp](https://github.com/alphavantage/alpha_vantage_mcp) ⭐ 229 | 🐛 3 | 🌐 Python | 📅 2026-10-03 - **Official** Alpha Vantage MCP server: real-time and historical data for stocks, forex, crypto, options, and ETFs.
 * [imbenrabi/Financial-Modeling-Prep-MCP-Server](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) ⭐ 149 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-05 - 250+ Financial Modeling Prep API tools: financials, technical indicators, insider trading, SEC filings, earnings, and crypto.
 * [stefanoamorelli/fred-mcp-server](https://github.com/stefanoamorelli/fred-mcp-server) ⭐ 135 | 🐛 5 | 🌐 TypeScript | 📅 2026-08-22 - Federal Reserve Economic Data (FRED) MCP server: access 800,000+ macroeconomic time series.
 * [kukapay/crypto-indicators-mcp](https://github.com/kukapay/crypto-indicators-mcp) ⭐ 131 | 🐛 7 | 🌐 JavaScript | 📅 2025-12-06 - Cryptocurrency technical analysis indicators (MACD, RSI, Bollinger Bands) via CCXT for AI trading agents.
-* [livetennisapi/livetennisapi-mcp](https://github.com/livetennisapi/livetennisapi-mcp) ⭐ 125 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-25 - Open-source MCP server for tennis scores, fixtures, rankings, and win probabilities for prediction-market research. API plan limits apply.
-* [itulo/eu-nordic-open-data-mcp](https://github.com/itulo/eu-nordic-open-data-mcp) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-09 - Open-source MCP server for official EU open data: ECB FX rates, policy rates and HICP inflation, EU consolidated sanctions screening, VIES VAT validation, and GLEIF LEI ownership chains. No API key for these tools; same tools also available as pay-per-use Apify actors.
+* [livetennisapi/livetennisapi-mcp](https://github.com/livetennisapi/livetennisapi-mcp) ⭐ 125 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29 - Open-source MCP server for tennis scores, fixtures, rankings, and win probabilities for prediction-market research. API plan limits apply.
+* [itulo/eu-nordic-open-data-mcp](https://github.com/itulo/eu-nordic-open-data-mcp) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29 - Open-source MCP server for official EU open data: ECB FX rates, policy rates and HICP inflation, EU consolidated sanctions screening, VIES VAT validation, and GLEIF LEI ownership chains. No API key for these tools; same tools also available as pay-per-use Apify actors.
 
 ### Trading Execution
 
 * [koreainvestment/open-trading-api](https://github.com/koreainvestment/open-trading-api) ⭐ 1,682 | 🐛 32 | 🌐 Python | 📅 2026-11-24 - **Official** Korea Investment & Securities Open API with MCP and LLM integration for Korean equity market trading.
-* [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) ⭐ 1,127 | 🐛 33 | 🌐 Python | 📅 2026-11-24 - **Official** Alpaca MCP server: natural-language trading of US stocks, ETFs, options, and crypto.
-* [ariadng/metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) ⭐ 861 | 🐛 31 | 🌐 Python | 📅 2026-03-28 - MCP bridge to MetaTrader 5 for natural-language trade execution and live position tracking across forex and futures.
+* [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) ⭐ 1,131 | 🐛 33 | 🌐 Python | 📅 2026-11-24 - **Official** Alpaca MCP server: natural-language trading of US stocks, ETFs, options, and crypto.
+* [ariadng/metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) ⭐ 862 | 🐛 31 | 🌐 Python | 📅 2026-03-28 - MCP bridge to MetaTrader 5 for natural-language trade execution and live position tracking across forex and futures.
 * [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) ⭐ 821 | 🐛 7 | 🌐 Rust | 📅 2026-10-29 - **Official** Kraken AI-native CLI with built-in MCP support for spot trading, portfolio management, and market data.
-* [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) ⭐ 523 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-25 - **Official** OKX MCP server: AI agent trading of spot, perpetuals, and futures with full order management.
+* [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) ⭐ 524 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-25 - **Official** OKX MCP server: AI agent trading of spot, perpetuals, and futures with full order management.
 * [mcpdotdirect/evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) ⭐ 381 | 🐛 14 | 🌐 TypeScript | 📅 2026-10-03 - 22-tool MCP server for 60+ EVM-compatible networks: token balances, smart contracts, and DeFi operations.
 * [rcontesti/IB\_MCP](https://github.com/rcontesti/IB_MCP) ⭐ 141 | 🐛 5 | 🌐 Python | 📅 2025-10-23 - Interactive Brokers TWS/Gateway MCP server for live trading and market access across 150 markets.
 * [QuantConnect/mcp-server](https://github.com/QuantConnect/mcp-server) ⭐ 82 | 🐛 13 | 📅 2026-10-26 - **Official** QuantConnect MCP server: write Python trading strategies, run cloud backtests, and deploy live algorithms.
 
 ### Research & Analysis
 
-* [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) ⭐ 7,946 | 🐛 194 | 🌐 JavaScript | 📅 2026-11-27 - **Official** Firecrawl MCP server for finance research agents: web search, scrape, and crawl, plus Alexandria providers for SEC EDGAR filings and FRED macro series. Alexandria requires an API key.
+* [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) ⭐ 7,952 | 🐛 195 | 🌐 JavaScript | 📅 2026-11-29 - **Official** Firecrawl MCP server for finance research agents: web search, scrape, and crawl, plus Alexandria providers for SEC EDGAR filings and FRED macro series. Alexandria requires an API key.
 * [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) ⭐ 1,453 | 🐛 9 | 🌐 Python | 📅 2026-11-24 - Open-source memory MCP for AI trading agents: three-layer architecture (raw memory → pattern reflection → strategy evolution).
 * [wshobson/maverick-mcp](https://github.com/wshobson/maverick-mcp) ⭐ 738 | 🐛 11 | 🌐 Python | 📅 2026-11-13 - Personal stock analysis MCP server: technical indicators, earnings calendars, options flow, and insider trades.
 * [stefanoamorelli/sec-edgar-mcp](https://github.com/stefanoamorelli/sec-edgar-mcp) ⭐ 390 | 🐛 13 | 🌐 Python | 📅 2026-11-01 - Direct SEC EDGAR access for AI assistants: 10-K, 10-Q, 8-K filings, and insider trading data.
-* [signal8ai/signal8-mcp](https://github.com/signal8ai/signal8-mcp) ⭐ 48 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - **Official** Signal8 MCP server: small-cap dilution (warrants, ATMs, shelf registrations, convertibles, cash runway) with each figure cited to its SEC filing, plus insider and congressional trades, halts and reverse splits. Requires a Signal8 Pro API key.
+* [signal8ai/signal8-mcp](https://github.com/signal8ai/signal8-mcp) ⭐ 45 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - **Official** Signal8 MCP server: small-cap dilution (warrants, ATMs, shelf registrations, convertibles, cash runway) with each figure cited to its SEC filing, plus insider and congressional trades, halts and reverse splits. Requires a Signal8 Pro API key.
 * [heubme2020/datasinking](https://github.com/heubme2020/datasinking) ⭐ 24 | 🐛 0 | 🌐 Python | 📅 2026-11-24 - Open-source MCP server for Asian financial reports as Markdown, with chapter-level access. Requires a DataSinking API key; usage limits apply.
-* [Kernel-Hunter/kandle](https://github.com/Kernel-Hunter/kandle) ⭐ 18 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-19 - Open-source browser charting app with an MCP server: agents read the chart, draw levels, add indicators and alerts, and run strategy backtests on crypto, stocks and forex.
-* [Beltran12138/evidence-deflator](https://github.com/Beltran12138/evidence-deflator) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - Open-source MCP server and Python library that checks how much of an LLM trading backtest falls before the model's training cutoff and how many clean months a claimed Sharpe needs after selection; publishes an evidence-adjusted leaderboard of public AI trading competitions.
+* [Kernel-Hunter/kandle](https://github.com/Kernel-Hunter/kandle) ⭐ 19 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-19 - Open-source browser charting app with an MCP server: agents read the chart, draw levels, add indicators and alerts, and run strategy backtests on crypto, stocks and forex.
+* [Beltran12138/evidence-deflator](https://github.com/Beltran12138/evidence-deflator) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - Open-source MCP server and Python library that checks how much of an LLM trading backtest falls before the model's training cutoff and how many clean months a claimed Sharpe needs after selection; publishes an evidence-adjusted leaderboard of public AI trading competitions.
 * [financial-reports/financial-reports-mcp-server](https://github.com/financial-reports/financial-reports-mcp-server) ⭐ 2 | 🐛 14 | 🌐 Python | 📅 2026-11-28 - **Official** FinancialFilings MCP server: annual and interim reports, ad-hoc disclosures and ESEF/XBRL filings from securities regulators in about 60 markets, with XBRL financials and company identifiers. Free with a registered account (OAuth).
 * [kburrus64-max/prop-firm-rules](https://github.com/kburrus64-max/prop-firm-rules) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-04 - Prop-firm risk rules MCP server (FTMO, Topstep, Apex and more): sourced daily-loss and max-drawdown limits plus a drawdown-room check for trading agents. Stdio or free hosted endpoint, no API key.
 
@@ -202,15 +202,15 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io/) servers t
 
 Price and Volume process with Technology Analysis Indices
 
-* [FinRL](https://github.com/AI4Finance-LLC/FinRL-Library) ⭐ 17,200 | 🐛 323 | 🌐 Jupyter Notebook | 📅 2026-11-27 - A Deep Reinforcement Learning Library for Automated Stock Trading in Quantitative Finance.
-* 🌟🌟 [stockpredictionai](https://github.com/borisbanushev/stockpredictionai) ⭐ 5,608 | 🐛 363 | 🌐 JavaScript | 📅 2025-08-19 - A complete process for predicting stock price movements.
-* 🌟 [Ensemble-Strategy](https://github.com/AI4Finance-LLC/Deep-Reinforcement-Learning-for-Automated-Stock-Trading-Ensemble-Strategy-ICAIF-2020) ⭐ 3,982 | 🐛 56 | 🌐 Python | 📅 2026-09-18 - Deep Reinforcement Learning for Automated Stock Trading.
+* [FinRL](https://github.com/AI4Finance-LLC/FinRL-Library) ⭐ 17,209 | 🐛 323 | 🌐 Jupyter Notebook | 📅 2026-11-27 - A Deep Reinforcement Learning Library for Automated Stock Trading in Quantitative Finance.
+* 🌟🌟 [stockpredictionai](https://github.com/borisbanushev/stockpredictionai) ⭐ 5,607 | 🐛 363 | 🌐 JavaScript | 📅 2025-08-19 - A complete process for predicting stock price movements.
+* 🌟 [Ensemble-Strategy](https://github.com/AI4Finance-LLC/Deep-Reinforcement-Learning-for-Automated-Stock-Trading-Ensemble-Strategy-ICAIF-2020) ⭐ 3,983 | 🐛 56 | 🌐 Python | 📅 2026-09-18 - Deep Reinforcement Learning for Automated Stock Trading.
 * 🌟 [Personae](https://github.com/Ceruleanacg/Personae) ⭐ 1,410 | 🐛 9 | 🌐 Python | 📅 2018-11-29 - Implements and environment of Deep Reinforcement Learning & Supervised Learning for Quantitative Trading.
-* [mlforecast](https://github.com/Nixtla/mlforecast) ⭐ 1,311 | 🐛 38 | 🌐 Python | 📅 2026-11-28 - Scalable machine learning based time series forecasting.
-* [stock\_market\_reinforcement\_learning](https://github.com/kh-kim/stock_market_reinforcement_learning) ⭐ 800 | 🐛 18 | 🌐 Python | 📅 2016-12-23 - Stock market trading OpenAI Gym environment with Deep Reinforcement Learning using Keras.
+* [mlforecast](https://github.com/Nixtla/mlforecast) ⭐ 1,312 | 🐛 40 | 🌐 Python | 📅 2026-11-28 - Scalable machine learning based time series forecasting.
+* [stock\_market\_reinforcement\_learning](https://github.com/kh-kim/stock_market_reinforcement_learning) ⭐ 801 | 🐛 18 | 🌐 Python | 📅 2016-12-23 - Stock market trading OpenAI Gym environment with Deep Reinforcement Learning using Keras.
 * [Chaos Genius](https://github.com/chaos-genius/chaos_genius) ⚠️ Archived - ML powered analytics engine for outlier/anomaly detection and root cause analysis..
-* [gym-trading](https://github.com/hackthemarket/gym-trading) ⭐ 714 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2018-02-26 - Environment for reinforcement-learning algorithmic trading models.
-* [deep\_rl\_trader](https://github.com/miroblog/deep_rl_trader) ⭐ 413 | 🐛 35 | 🌐 Python | 📅 2022-12-08 - Trading environment(OpenAI Gym) + DDQN (Keras-RL).
+* [gym-trading](https://github.com/hackthemarket/gym-trading) ⭐ 715 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2018-02-26 - Environment for reinforcement-learning algorithmic trading models.
+* [deep\_rl\_trader](https://github.com/miroblog/deep_rl_trader) ⭐ 414 | 🐛 35 | 🌐 Python | 📅 2022-12-08 - Trading environment(OpenAI Gym) + DDQN (Keras-RL).
 * [DeepLearningNotes](https://github.com/AlphaSmartDog/DeepLearningNotes) ⭐ 380 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2018-02-03 - Machine learning in quant analysis.
 * [AutomatedStockTrading-DeepQ-Learning](https://github.com/sachink2010/AutomatedStockTrading-DeepQ-Learning) ⭐ 308 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2021-08-31 - Build a Deep Q-learning reinforcement agent model as automated trading robot.
 * [tf\_deep\_rl\_trader](https://github.com/miroblog/tf_deep_rl_trader) ⭐ 252 | 🐛 36 | 🌐 Python | 📅 2022-12-08 - Trading environment(OpenAI Gym) + PPO(TensorForce).
@@ -219,29 +219,29 @@ Price and Volume process with Technology Analysis Indices
 * [Quantium Research](https://github.com/quantium-ai/research) ⭐ 68 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-12-19 - Research experiments exploring uncommon quant techniques.
 * [zenbrain](https://github.com/carlos8f/zenbrain) ⭐ 51 | 🐛 2 | 🌐 CSS | 📅 2016-08-29 - A framework for machine-learning bots.
 * [Quantitative-Trading](https://github.com/Ceruleanacg/Quantitative-Trading) ⭐ 41 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2018-05-09 - Papers and code implementing Quantitative-Trading.
-* [patternity](https://github.com/quantium-ai/patternity) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2024-07-26 - Deterministic algorithm for stock price prediction, focusing on pattern recognition in historical data.
+* [patternity](https://github.com/quantium-ai/patternity) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2024-07-26 - Deterministic algorithm for stock price prediction, focusing on pattern recognition in historical data.
 * [PredixLab Signals](https://github.com/predixlab/predixlab-signals) ⭐ 0 | 🐛 3 | 🌐 Python | 📅 2026-11-28 - Python research pipeline for daily US equity signals (S\&P 500 / Nasdaq-100): LightGBM with purged walk-forward validation, next-session backtests with per-side costs, and leakage tests. Daily data only; not live quotes.
 
 ### Portfolio Management
 
-* [skfolio](https://github.com/skfolio/skfolio) ⭐ 2,682 | 🐛 32 | 🌐 Python | 📅 2026-11-29 - Python library for portfolio optimization built on top of scikit-learn.
-* [PGPortfolio](https://github.com/ZhengyaoJiang/PGPortfolio) ⭐ 1,853 | 🐛 56 | 🌐 Python | 📅 2021-10-09 - A Deep Reinforcement Learning framework for the financial portfolio management problem.
+* [skfolio](https://github.com/skfolio/skfolio) ⭐ 2,686 | 🐛 31 | 🌐 Python | 📅 2026-11-29 - Python library for portfolio optimization built on top of scikit-learn.
+* [PGPortfolio](https://github.com/ZhengyaoJiang/PGPortfolio) ⭐ 1,854 | 🐛 56 | 🌐 Python | 📅 2021-10-09 - A Deep Reinforcement Learning framework for the financial portfolio management problem.
 * [DeepDow](https://github.com/jankrepl/deepdow) ⭐ 1,203 | 🐛 29 | 🌐 Python | 📅 2024-01-24 - Portfolio optimization with deep learning.
 * [Deep-Reinforcement-Stock-Trading](https://github.com/Albert-Z-Guo/Deep-Reinforcement-Stock-Trading) ⭐ 688 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2024-11-06 - A light-weight deep reinforcement learning framework for portfolio management.
 * [qtrader](https://github.com/filangel/qtrader) ⚠️ Archived - Reinforcement Learning for portfolio management.
-* [ml-quant-trading](https://github.com/initial-d/ml-quant-trading) ⭐ 116 | 🐛 3 | 🌐 Python | 📅 2026-11-27 - PyTorch research stack for mask-aware multi-factor modeling, ML baselines, portfolio optimization, and vectorized backtesting.
+* [ml-quant-trading](https://github.com/initial-d/ml-quant-trading) ⭐ 116 | 🐛 3 | 🌐 Python | 📅 2026-11-29 - PyTorch research stack for mask-aware multi-factor modeling, ML baselines, portfolio optimization, and vectorized backtesting.
 * [CAST](https://github.com/FanBroWell/CAST) ⭐ 6 | 🐛 1 | 🌐 Python | 📅 2026-10-08 - Cross-asset Kalman filtering with model predictive control for limiting portfolio drawdown (ICDM 2026).
 
 ### High Frequency Trading
 
-* [High-Frequency-Trading-Model-with-IB](https://github.com/jamesmawm/High-Frequency-Trading-Model-with-IB) ⭐ 2,947 | 🐛 12 | 🌐 Python | 📅 2025-05-29 - A high-frequency trading model using Interactive Brokers API with pairs and mean-reversion.
-* 🌟 [SGX-Full-OrderBook-Tick-Data-Trading-Strategy](https://github.com/rorysroes/SGX-Full-OrderBook-Tick-Data-Trading-Strategy) ⭐ 2,377 | 🐛 5 | 🌐 Jupyter Notebook | 📅 2022-08-27 - Solutions for high-frequency trading (HFT) strategies using data science approaches (Machine Learning) on Full Orderbook Tick Data.
+* [High-Frequency-Trading-Model-with-IB](https://github.com/jamesmawm/High-Frequency-Trading-Model-with-IB) ⭐ 2,948 | 🐛 12 | 🌐 Python | 📅 2025-05-29 - A high-frequency trading model using Interactive Brokers API with pairs and mean-reversion.
+* 🌟 [SGX-Full-OrderBook-Tick-Data-Trading-Strategy](https://github.com/rorysroes/SGX-Full-OrderBook-Tick-Data-Trading-Strategy) ⭐ 2,378 | 🐛 5 | 🌐 Jupyter Notebook | 📅 2022-08-27 - Solutions for high-frequency trading (HFT) strategies using data science approaches (Machine Learning) on Full Orderbook Tick Data.
 * [HFT\_Bitcoin](https://github.com/ghgr/HFT_Bitcoin) ⭐ 174 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2017-08-21 - Analysis of High Frequency Trading on Bitcoin exchanges.
 
 ### Event Drive
 
 * 🌟 [trump2cash](https://github.com/maxbbraun/trump2cash) ⚠️ Archived - A stock trading bot powered by Trump tweets.
-* 🌟🌟 [stockpredictionai](https://github.com/borisbanushev/stockpredictionai) ⭐ 5,608 | 🐛 363 | 🌐 JavaScript | 📅 2025-08-19 - Complete process for predicting stock price movements.
+* 🌟🌟 [stockpredictionai](https://github.com/borisbanushev/stockpredictionai) ⭐ 5,607 | 🐛 363 | 🌐 JavaScript | 📅 2025-08-19 - Complete process for predicting stock price movements.
 
 ### Crypto Currencies Strategies
 
@@ -256,9 +256,9 @@ Price and Volume process with Technology Analysis Indices
 
 ### Technical Analysis
 
-* [quant-trading](https://github.com/je-suis-tm/quant-trading) ⭐ 11,359 | 🐛 1 | 🌐 Python | 📅 2026-06-20 - Python quantitative trading strategies.
+* [quant-trading](https://github.com/je-suis-tm/quant-trading) ⭐ 11,361 | 🐛 2 | 🌐 Python | 📅 2026-06-20 - Python quantitative trading strategies.
 * [crypto-signal](https://github.com/CryptoSignal/crypto-signal) ⭐ 5,667 | 🐛 56 | 🌐 Python | 📅 2024-07-07 - Automated crypto trading & technical analysis (TA) bot for Bittrex, Binance, GDAX, and more.
-* [Gekko-Strategies](https://github.com/xFFFFF/Gekko-Strategies) ⭐ 1,446 | 🐛 19 | 🌐 JavaScript | 📅 2020-01-09 - Strategies to Gekko trading bot with backtests results and some useful tools.
+* [Gekko-Strategies](https://github.com/xFFFFF/Gekko-Strategies) ⭐ 1,447 | 🐛 19 | 🌐 JavaScript | 📅 2020-01-09 - Strategies to Gekko trading bot with backtests results and some useful tools.
 * [Gekko-Bot-Resources](https://github.com/cloggy45/Gekko-Bot-Resources) ⚠️ Archived - Gekko bot resources.
 * [forex.analytics](https://github.com/mkmarek/forex.analytics) ⚠️ Archived - Node.js native library performing technical analysis over an OHLC dataset with use of genetic algorithmv.
 * [gekko\_tools](https://github.com/tommiehansen/gekko_tools) ⭐ 144 | 🐛 0 | 🌐 Shell | 📅 2020-02-04 - Gekko strategies, tools etc.
@@ -273,7 +273,7 @@ Price and Volume process with Technology Analysis Indices
 
 - [MarginSafe.ai](https://marginsafe.ai) - AI stock analysis platform specialized in intrinsic value and Wyckoff timing.
 
-* [PineTS](https://github.com/LuxAlgo/PineTS) ⭐ 997 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-13 - Open-source Pine Script transpiler and runtime for indicators and strategies in Node.js and browsers, using live or custom market data.
+* [PineTS](https://github.com/LuxAlgo/PineTS) ⭐ 998 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-13 - Open-source Pine Script transpiler and runtime for indicators and strategies in Node.js and browsers, using live or custom market data.
 * [Wickra](https://github.com/wickra-lib/wickra) ⭐ 79 | 🐛 0 | 🌐 Rust | 📅 2026-11-27 - Native library computing 500+ technical-analysis indicators over OHLC data, streaming-first; Rust core with Python, Node.js, WASM and a C ABI (C/C++/C#/Go/Java/R) bindings.
 
 ### Lottery & Gamble
@@ -282,7 +282,7 @@ Price and Volume process with Technology Analysis Indices
 
 ### Arbitrage
 
-* [bitcoin-arbitrage](https://github.com/maxme/bitcoin-arbitrage) ⭐ 2,588 | 🐛 15 | 🌐 Python | 📅 2024-10-20 - Bitcoin arbitrage opportunity detector.
+* [bitcoin-arbitrage](https://github.com/maxme/bitcoin-arbitrage) ⭐ 2,590 | 🐛 15 | 🌐 Python | 📅 2024-10-20 - Bitcoin arbitrage opportunity detector.
 * [cryptocurrency-arbitrage](https://github.com/manu354/cryptocurrency-arbitrage) ⭐ 1,284 | 🐛 17 | 🌐 JavaScript | 📅 2022-05-15 - A crypto currency arbitrage opportunity calculator. Over 800 currencies and 50 markets.
 * [ArbitrageBot](https://github.com/BatuhanUsluel/ArbitrageBot) ⭐ 177 | 🐛 0 | 🌐 Python | 📅 2017-09-10 - Arbitrage bot that currently works on bittrex & poloniex.
 * [r2](https://github.com/bitrinjani/r2) - Automatic arbitrage trading system powered by Node.js + TypeScript.
@@ -292,7 +292,7 @@ Price and Volume process with Technology Analysis Indices
 
 #### Traditional Markets
 
-* [Tushare](https://github.com/waditu/tushare) ⭐ 15,509 | 🐛 804 | 🌐 Python | 📅 2024-03-13 - TuShare is a utility for crawling historical data of China stocks.
+* [Tushare](https://github.com/waditu/tushare) ⭐ 15,510 | 🐛 804 | 🌐 Python | 📅 2024-03-13 - TuShare is a utility for crawling historical data of China stocks.
 * [yahoo-finance](https://github.com/lukaszbanasiak/yahoo-finance) ⭐ 1,453 | 🐛 87 | 🌐 Python | 📅 2023-12-25 - Python module to get stock data from Yahoo! Finance.
 * [FinanceKit MCP](https://github.com/vdalhambra/financekit-mcp) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2026-04-17 - MCP server for stock quotes, technical analysis, crypto data, risk metrics, and portfolio analysis. No API keys for core data.
 * [autorekt](https://github.com/autorekt/autorekt) ⭐ 5 | 🐛 0 | 🌐 Rust | 📅 2026-11-14 - CLI and agent skill that give AI agents market data from free public sources: cross-asset prices, dollar liquidity, swap spreads, positioning, options gamma, China money markets and prediction-market odds, with the age of every value.
@@ -332,7 +332,7 @@ Price and Volume process with Technology Analysis Indices
 
 #### News Data
 
-* [WorldMonitor](https://github.com/koala73/worldmonitor) ⭐ 91,298 | 🐛 321 | 🌐 TypeScript | 📅 2026-11-28 - AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.
+* [WorldMonitor](https://github.com/koala73/worldmonitor) ⭐ 91,329 | 🐛 325 | 🌐 TypeScript | 📅 2026-11-30 - AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.
 
 #### Alternative Data
 
@@ -348,13 +348,13 @@ Price and Volume process with Technology Analysis Indices
 
 ## Research Tools
 
-* 🌟🌟 [TensorTrade](https://github.com/tensortrade-org/tensortrade) ⭐ 7,352 | 🐛 49 | 🌐 Python | 📅 2026-02-19 - Trade efficiently with reinforcement learning.
-* [pyfolio](https://github.com/quantopian/pyfolio) ⭐ 6,444 | 🐛 166 | 🌐 Jupyter Notebook | 📅 2023-12-23 - Portfolio and risk analytics in Python.
-* [alphalens](https://github.com/quantopian/alphalens) ⭐ 4,528 | 🐛 50 | 🌐 Jupyter Notebook | 📅 2024-02-12 - Performance analysis of predictive (alpha) stock factors.
-* [zvt](https://github.com/zvtvz/zvt) ⭐ 4,345 | 🐛 8 | 🌐 Python | 📅 2026-07-01 - Zero vector trader.
-* [empyrical](https://github.com/quantopian/empyrical) ⭐ 1,524 | 🐛 37 | 🌐 Python | 📅 2024-07-26 - Common financial risk and performance metrics. Used by Zipline and pyfolio.
+* 🌟🌟 [TensorTrade](https://github.com/tensortrade-org/tensortrade) ⭐ 7,355 | 🐛 49 | 🌐 Python | 📅 2026-02-19 - Trade efficiently with reinforcement learning.
+* [pyfolio](https://github.com/quantopian/pyfolio) ⭐ 6,445 | 🐛 166 | 🌐 Jupyter Notebook | 📅 2023-12-23 - Portfolio and risk analytics in Python.
+* [alphalens](https://github.com/quantopian/alphalens) ⭐ 4,530 | 🐛 50 | 🌐 Jupyter Notebook | 📅 2024-02-12 - Performance analysis of predictive (alpha) stock factors.
+* [zvt](https://github.com/zvtvz/zvt) ⭐ 4,346 | 🐛 8 | 🌐 Python | 📅 2026-07-01 - Zero vector trader.
+* [empyrical](https://github.com/quantopian/empyrical) ⭐ 1,526 | 🐛 37 | 🌐 Python | 📅 2024-07-26 - Common financial risk and performance metrics. Used by Zipline and pyfolio.
 * [JAQS](https://github.com/quantOS-org/JAQS) ⭐ 631 | 🐛 45 | 🌐 Python | 📅 2019-04-25 - An open source quant strategies research platform.
-* [tracemodel](https://github.com/datayoga-io/tracemodel) ⭐ 14 | 🐛 13 | 🌐 Python | 📅 2026-11-28 - Python library for financial models that AI agents fill from filings: every number has a source, formulas are traced, and checks catch totals that do not tie.
+* [tracemodel](https://github.com/datayoga-io/tracemodel) ⭐ 14 | 🐛 14 | 🌐 Python | 📅 2026-11-29 - Python library for financial models that AI agents fill from filings: every number has a source, formulas are traced, and checks catch totals that do not tie.
 * [CRNG](https://github.com/brotto/crng) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-04-12 - Contingency RNG, generates random numbers with real market fat tails (K=5-220) and volatility clustering. Matches 86% of real market metrics vs 14% for NumPy. Includes regime detector.
 * [FinTwin](https://github.com/SpiliosDimakopoulos/fintwin) ⭐ 4 | 🐛 21 | 🌐 Python | 📅 2026-11-19 - Open source digital twin of 390+ public companies' finances built from SEC XBRL filings, with Monte Carlo stress tests, conformal forecast intervals and an out-of-sample backtest on 5,000+ SEC filers. Live dashboard and paper included.
 * [wallstreetype-research](https://github.com/lss680455-create/wallstreetype-research) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-09-17 - Agent-agnostic equity-research pipeline that turns sell-side report methodology into runnable code: a dual-market data layer (US / A-share), institutional chart families, six layout templates, and Markdown-to-Word/PDF report production.
@@ -380,25 +380,25 @@ For Back Test & Live trading
 
 **System**
 
-* 🌟🌟🌟 [OpenBB](https://github.com/OpenBB-finance/OpenBB) ⭐ 75,833 | 🐛 117 | 🌐 Python | 📅 2026-11-29 - AI-powered opensource research and analytics workspace.
-* [backtrader](https://github.com/backtrader/backtrader) ⭐ 23,828 | 🐛 64 | 🌐 Python | 📅 2024-08-19 - Python backtesting library for trading strategies.
-* [lean](https://github.com/QuantConnect/Lean) ⭐ 22,771 | 🐛 344 | 🌐 C# | 📅 2026-11-27 - Algorithmic trading engine built for easy strategy research, backtesting and live trading.
-* 🌟🌟 [zipline](https://github.com/quantopian/zipline) ⭐ 20,274 | 🐛 368 | 🌐 Python | 📅 2024-02-13 - A python algorithmic trading library.
-* [rqalpha](https://github.com/ricequant/rqalpha) ⭐ 6,904 | 🐛 16 | 🌐 Python | 📅 2026-10-28 - A extendable, replaceable Python algorithmic backtest & trading framework.
-* [kungfu](https://github.com/taurusai/kungfu) ⭐ 4,543 | 🐛 103 | 🌐 C++ | 📅 2026-11-24 - Kungfu Master trading system.
-* [lumibot](https://github.com/Lumiwealth/lumibot) ⭐ 2,259 | 🐛 128 | 🌐 Python | 📅 2026-11-28 - Python framework for backtesting and live trading with the same strategy code, with a built-in AI agent runtime and 12 broker integrations across stocks, options, futures, forex, crypto and prediction markets.
+* 🌟🌟🌟 [OpenBB](https://github.com/OpenBB-finance/OpenBB) ⭐ 75,887 | 🐛 109 | 🌐 Python | 📅 2026-11-29 - AI-powered opensource research and analytics workspace.
+* [backtrader](https://github.com/backtrader/backtrader) ⭐ 23,831 | 🐛 64 | 🌐 Python | 📅 2024-08-19 - Python backtesting library for trading strategies.
+* [lean](https://github.com/QuantConnect/Lean) ⭐ 22,788 | 🐛 346 | 🌐 C# | 📅 2026-11-27 - Algorithmic trading engine built for easy strategy research, backtesting and live trading.
+* 🌟🌟 [zipline](https://github.com/quantopian/zipline) ⭐ 20,276 | 🐛 368 | 🌐 Python | 📅 2024-02-13 - A python algorithmic trading library.
+* [rqalpha](https://github.com/ricequant/rqalpha) ⭐ 6,906 | 🐛 16 | 🌐 Python | 📅 2026-10-28 - A extendable, replaceable Python algorithmic backtest & trading framework.
+* [kungfu](https://github.com/taurusai/kungfu) ⭐ 4,542 | 🐛 103 | 🌐 C++ | 📅 2026-11-24 - Kungfu Master trading system.
+* [lumibot](https://github.com/Lumiwealth/lumibot) ⭐ 2,261 | 🐛 128 | 🌐 Python | 📅 2026-11-28 - Python framework for backtesting and live trading with the same strategy code, with a built-in AI agent runtime and 12 broker integrations across stocks, options, futures, forex, crypto and prediction markets.
 * [the0](https://github.com/alexanderwanyoike/the0) ⭐ 440 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-15 - Self-hosted execution engine for algorithmic trading bots. Supports Python, TypeScript, Rust, C++, C#, Scala, and Haskell. Each bot runs in an isolated container with scheduled or streaming execution.
 * [finclaw](https://github.com/NeuZhou/finclaw) ⭐ 34 | 🐛 1 | 📅 2026-04-18 - AI-native quantitative trading engine with 484 alpha factors, genetic algorithm strategy evolution, walk-forward backtesting and paper trading. Supports A-shares, crypto, and MCP server for AI agent integration.
 * 🌟 [TradingView](http://tradingview.com/) - Get real-time information and market insights.
 
 **Combine & Rebuild**
 
-* [pylivetrader](https://github.com/alpacahq/pylivetrader) ⭐ 685 | 🐛 22 | 🌐 Python | 📅 2022-10-04 - Python live trade execution library with zipline interface.
+* [pylivetrader](https://github.com/alpacahq/pylivetrader) ⭐ 686 | 🐛 22 | 🌐 Python | 📅 2022-10-04 - Python live trade execution library with zipline interface.
 * [CoinMarketCapBacktesting](https://github.com/JimmyWuMadchester/CoinMarketCapBacktesting) ⚠️ Archived - As backtest frameworks for coin trading strategy.
 
 ### Crypto Currencies
 
-* [abu](https://github.com/bbfamily/abu) ⭐ 19,276 | 🐛 5 | 🌐 Python | 📅 2026-10-16 - A quant trading system base on python.
+* [abu](https://github.com/bbfamily/abu) ⭐ 19,287 | 🐛 5 | 🌐 Python | 📅 2026-10-16 - A quant trading system base on python.
 * [zenbot](https://github.com/DeviaVir/zenbot) ⚠️ Archived - Command-line crypto currency trading bot using Node.js and MongoDB.
 * [catalyst](https://github.com/enigmampc/catalyst) ⚠️ Archived - An algorithmic trading library for Crypto-Assets in python.
 * [magic8bot](https://github.com/magic8bot/magic8bot) ⭐ 408 | 🐛 11 | 🌐 TypeScript | 📅 2023-03-04 - Crypto currency trading bot using Node.js and MongoDB.
@@ -430,21 +430,21 @@ Do it in real world!
 
 ### Framework
 
-* [tf-quant-finance](https://github.com/google/tf-quant-finance) ⭐ 5,583 | 🐛 42 | 🌐 Python | 📅 2026-08-06 - High-performance TensorFlow library for quantitative finance.
+* [tf-quant-finance](https://github.com/google/tf-quant-finance) ⭐ 5,585 | 🐛 42 | 🌐 Python | 📅 2026-08-06 - High-performance TensorFlow library for quantitative finance.
 
 ### Visualizing
 
-* [netron](https://github.com/lutzroeder/netron) ⭐ 33,739 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-28 - Visualizer for deep learning and machine learning models.
-* [playground](https://github.com/tensorflow/playground) ⭐ 13,125 | 🐛 147 | 🌐 TypeScript | 📅 2026-06-10 - Play with neural networks.
-* [KLineChart](https://github.com/liihuu/KLineChart) ⭐ 4,345 | 🐛 61 | 🌐 TypeScript | 📅 2026-11-16 - Highly customizable professional lightweight financial charts
+* [netron](https://github.com/lutzroeder/netron) ⭐ 33,743 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-30 - Visualizer for deep learning and machine learning models.
+* [playground](https://github.com/tensorflow/playground) ⭐ 13,127 | 🐛 147 | 🌐 TypeScript | 📅 2026-06-10 - Play with neural networks.
+* [KLineChart](https://github.com/liihuu/KLineChart) ⭐ 4,349 | 🐛 61 | 🌐 TypeScript | 📅 2026-11-16 - Highly customizable professional lightweight financial charts
 
 ### GYM Environment
 
-* 🌟 [TradingGym](https://github.com/Yvictor/TradingGym) ⭐ 1,932 | 🐛 11 | 🌐 Python | 📅 2024-02-11 - Trading and Backtesting environment for training reinforcement learning agent.
-* [btgym](https://github.com/Kismuz/btgym) ⭐ 1,037 | 🐛 11 | 🌐 Python | 📅 2021-08-28 - Scalable, event-driven, deep-learning-friendly backtesting library.
+* 🌟 [TradingGym](https://github.com/Yvictor/TradingGym) ⭐ 1,934 | 🐛 11 | 🌐 Python | 📅 2024-02-11 - Trading and Backtesting environment for training reinforcement learning agent.
+* [btgym](https://github.com/Kismuz/btgym) ⭐ 1,038 | 🐛 11 | 🌐 Python | 📅 2021-08-28 - Scalable, event-driven, deep-learning-friendly backtesting library.
 * [TradzQAI](https://github.com/kkuette/TradzQAI) ⭐ 167 | 🐛 7 | 🌐 Python | 📅 2022-06-21 - Trading environment for RL agents, backtesting and training.
 * [TraderHarness](https://github.com/HephaestLab/TraderHarness) ⭐ 46 | 🐛 0 | 🌐 Python | 📅 2026-11-12 - Contamination-resistant A-share backtesting environment for LLM trading agents, with point-in-time masking, entity/date anonymization, fingerprinted replay, and trajectory (SFT) export.
-* [tradefloor](https://github.com/simoncoombes/tradefloor) ⭐ 3 | 🐛 9 | 🌐 Python | 📅 2026-11-28 - Simulated stock markets with a limit order book per company and an economy underneath, for testing RL policies and LLM trading agents, with a Gymnasium environment and adapters for the OpenAI Agents SDK, PydanticAI and LangGraph.
+* [tradefloor](https://github.com/simoncoombes/tradefloor) ⭐ 3 | 🐛 12 | 🌐 Python | 📅 2026-11-30 - Simulated stock markets with a limit order book per company and an economy underneath, for testing RL policies and LLM trading agents, with a Gymnasium environment and adapters for the OpenAI Agents SDK, PydanticAI and LangGraph.
 
 ## Articles
 
@@ -455,7 +455,7 @@ Do it in real world!
 ## Others
 
 * [gekko-quasar-ui](https://github.com/H256/gekko-quasar-ui) ⚠️ Archived - An UI port for gekko trading bot using Quasar framework.
-* [zipline-tensorboard](https://github.com/jimgoo/zipline-tensorboard) ⭐ 106 | 🐛 1 | 🌐 Python | 📅 2022-10-26 - TensorBoard as a Zipline dashboard.
+* [zipline-tensorboard](https://github.com/jimgoo/zipline-tensorboard) ⭐ 107 | 🐛 1 | 🌐 Python | 📅 2022-10-26 - TensorBoard as a Zipline dashboard.
 * [Floom](https://github.com/FloomAI/Floom) ⭐ 48 | 🐛 0 | 🌐 C# | 📅 2024-11-17 AI gateway and marketplace for developers, enables streamlined integration and least volatile approach of AI features into products
 * [Registry Broker](https://github.com/hashgraph-online/hashnet-mcp-js) ⭐ 13 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01 - Universal AI agent index for discovering trading agents across Virtuals Protocol, NANDA, MCP, and other registries.
 * [LendTrain](https://www.lendtrain.com) - AI-native mortgage refinance plugin for Claude Code with real-time institutional pricing, state-specific closing costs, FHA Streamline/VA IRRRL detection, and regulatory compliance. Uses MCP (Model Context Protocol) to connect LLMs to live mortgage pricing.
@@ -465,15 +465,15 @@ Do it in real world!
 
 #### Other Resource
 
-* [awesome-quant](https://github.com/wilsonfreitas/awesome-quant) ⭐ 30,971 | 🐛 368 | 🌐 Python | 📅 2026-11-29 - A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance).
+* [awesome-quant](https://github.com/wilsonfreitas/awesome-quant) ⭐ 30,991 | 🐛 371 | 🌐 Python | 📅 2026-11-30 - A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance).
 * 🌟🌟🌟 [Stock-Prediction-Models](https://github.com/huseinzol05/Stock-Prediction-Models) ⚠️ Archived - Stock-Prediction-Models, Gathers machine learning and deep learning models for Stock forecasting, included trading bots and simulations.
-* 🌟🌟 [Financial Machine Learning](https://github.com/firmai/financial-machine-learning) ⭐ 8,847 | 🐛 18 | 🌐 Python | 📅 2025-01-03 - A curated list of practical financial machine learning (FinML) tools and applications. This collection is primarily in Python.
-* 🌟 [Awesome-Quant-Machine-Learning-Trading](https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading) ⭐ 4,158 | 🐛 27 | 📅 2025-05-21 - Quant / Algorithm trading resources with an emphasis on Machine Learning.
-* [FinancePy](https://github.com/domokane/FinancePy) ⭐ 3,241 | 🐛 35 | 🌐 Python | 📅 2026-11-28 - A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives.
+* 🌟🌟 [Financial Machine Learning](https://github.com/firmai/financial-machine-learning) ⭐ 8,850 | 🐛 18 | 🌐 Python | 📅 2025-01-03 - A curated list of practical financial machine learning (FinML) tools and applications. This collection is primarily in Python.
+* 🌟 [Awesome-Quant-Machine-Learning-Trading](https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading) ⭐ 4,160 | 🐛 28 | 📅 2025-05-21 - Quant / Algorithm trading resources with an emphasis on Machine Learning.
+* [FinancePy](https://github.com/domokane/FinancePy) ⭐ 3,244 | 🐛 36 | 🌐 Python | 📅 2026-11-28 - A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives.
 * [Explore Finance Service Libraries & Projects](https://kandi.openweaver.com/explore/financial-services#Top-Authors) - Explore a curated list of Fintech popular & new libraries, top authors, trending project kits, discussions, tutorials & learning resources on kandi.
 * [AgentMarket](https://agentmarket.cloud) - B2A marketplace for AI agents. 189 listings, 28M+ real energy data records, LangChain/MCP integration.
 * [MeterCall](https://metercall.ai/?v=f\&src=github) — One metered API gateway. 21M+ endpoints (payments, SMS, AI, CRMs, gov data). Free tier; pay per call.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
